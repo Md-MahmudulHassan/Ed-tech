@@ -1,0 +1,21 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executable files
+main
+main.exe
+
+# VS Code / IDE settings
+.vscode/
+*.code-workspace
+
+# Backup files
+*~
+*.bak
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+

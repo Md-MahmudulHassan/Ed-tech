@@ -1,0 +1,50 @@
+[
+    {
+        "courseID": "CSE101",
+        "courseName": "Introduction to Programming",
+        "enrolledStudents": [],
+        "instructorName": "Hassan"
+    },
+    {
+        "courseID": "ECE201",
+        "courseName": "Digital Logic Design",
+        "enrolledStudents": ["S001", "S002"],
+        "instructorName": "Hassan"
+    },
+    {
+        "courseID": "ECE202",
+        "courseName": "Circuit Analysis",
+        "enrolledStudents": ["S001", "S002"],
+        "instructorName": "Hassan"
+    },
+    {
+        "courseID": "ECE1210",
+        "courseName": "Analog Electronics",
+        "enrolledStudents": ["S001", "S002"],
+        "instructorName": "Hassan"
+    },
+    {
+        "courseID": "CSE201",
+        "courseName": "Data Structures",
+        "enrolledStudents": ["S003"],
+        "instructorName": "Ahmed"
+    },
+    {
+        "courseID": "CSE301",
+        "courseName": "Database Systems",
+        "enrolledStudents": ["S001", "S003"],
+        "instructorName": "Sara"
+    },
+    {
+        "courseID": "ECE301",
+        "courseName": "Microprocessors",
+        "enrolledStudents": [],
+        "instructorName": "Hassan"
+    },
+    {
+        "courseID": "CSE401",
+        "courseName": "Operating Systems",
+        "enrolledStudents": ["S002", "S003"],
+        "instructorName": "Ahmed"
+    }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "A001",
+    "name": "Mahmudul",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": "T001",
+    "name": "Hassan",
+    "email": "teacher@example.com",
+    "password": "Hassan123",
+    "role": "teacher"
+  },
+  {
+    "id": "T002",
+    "name": "Siam",
+    "email": "teacher2@example.com",
+    "password": "siam456",
+    "role": "teacher"
+  },
+  {
+    "id": "S001",
+    "name": "Sakib",
+    "email": "sakib@student.com",
+    "password": "omi456",
+    "role": "student"
+  },
+  {
+    "id": "S002",
+    "name": "Omi",
+    "email": "Omi@student.com",
+    "password": "omi456",
+    "role": "student"
+  }
+]
